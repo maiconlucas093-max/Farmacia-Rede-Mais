@@ -10,3 +10,56 @@
 @media(max-width:900px){.main-nav{gap:15px}.hero{gap:25px}.category-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.search-section{align-items:flex-start;flex-direction:column}.search-box{width:100%}}
 @media(max-width:650px){.site-header{height:72px;padding:8px 18px}.brand{width:135px;height:52px}.menu-toggle{display:block;margin-left:auto}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:15px 22px 22px;box-shadow:0 12px 18px #003b4718;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 0;border-bottom:1px solid var(--line)}.header-whatsapp{padding:10px 12px;font-size:.78rem}.hero{padding:43px 22px 55px;grid-template-columns:1fr;gap:25px}.hero h1{font-size:2.65rem}.hero-art{min-height:220px}.hero-logo-frame{height:210px;width:100%;border-width:6px}.floating-note{right:0;bottom:-10px}.hero-trust{gap:10px;font-size:.76rem}.search-section{padding:32px 22px}.section{padding:48px 22px}.section-heading{display:block}.section-heading>p{margin-top:8px}.category-grid{grid-template-columns:repeat(2,1fr);gap:10px}.category-card{padding:17px 8px}.product-grid{gap:10px}.product-card{padding:12px;min-height:235px}.product-visual{height:85px}.promo-band{margin:12px 15px 20px;padding:28px 22px;display:block}.promo-band .btn{margin-top:20px;width:100%}.about-section{grid-template-columns:1fr;gap:20px}.about-symbol{width:90px;height:90px;font-size:4rem;border-radius:27px}.contact-section{padding:42px 22px;grid-template-columns:1fr}.contact-section>.btn{width:100%}.contact-placeholder{grid-column:auto;display:grid;gap:5px}.footer{grid-template-columns:1fr 1fr;padding:35px 22px 22px;gap:25px}.footer-brand{grid-column:1/-1}.footer small{grid-column:1/-1}.cart-fab{left:12px;bottom:14px;padding:11px 14px}.floating-whatsapp{right:13px;bottom:14px;width:53px;height:53px}.search-box{height:auto;min-height:54px}.search-box button{padding:11px 12px;font-size:.85rem}.search-box input{font-size:.86rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* CABECALHO TURQUESA - REDE MAIS */
+.site-header {
+  background: var(--teal);
+  box-shadow: 0 4px 18px rgba(7, 84, 100, .16);
+}
+
+.main-nav a {
+  color: #fff;
+}
+
+.main-nav a:hover {
+  color: #e2fbfc;
+}
+
+.menu-toggle {
+  background: rgba(255,255,255,.9);
+  color: var(--navy);
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 650px) {
+  .site-header {
+    gap: 10px;
+  }
+
+  .brand {
+    flex: 0 0 auto;
+    order: 1;
+  }
+
+  .header-whatsapp {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .menu-toggle {
+    order: 3;
+    margin-left: 0;
+    flex: 0 0 auto;
+  }
+
+  .main-nav {
+    top: 72px;
+    background: var(--teal);
+  }
+
+  .main-nav a {
+    color: #fff;
+    border-bottom-color: rgba(255,255,255,.22);
+  }
+}
+
